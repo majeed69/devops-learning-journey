@@ -4,7 +4,7 @@ Documenting my path from BCA graduate to job-ready DevOps/Cloud engineer. Public
 
 **Current focus:** AWS Cloud Practitioner certification (target: July 14, 2026)
 **Background:** AWS, Docker, Nginx, GitHub Actions, Linux administration
-**Connect:** [LinkedIn](#) · [X/Twitter](#)
+**Connect:** [LinkedIn]([#](https://www.linkedin.com/in/majeedmujawar/)) · [X/Twitter](#)
 
 ---
 
