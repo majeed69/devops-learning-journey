@@ -1,0 +1,17 @@
+# Never commit secrets
+*.pem
+*.key
+.env
+.env.*
+credentials.json
+aws-credentials*
+
+# OS/editor junk
+.DS_Store
+.vscode/
+*.swp
+
+# Terraform (when Phase 3 starts)
+.terraform/
+*.tfstate
+*.tfstate.backup
